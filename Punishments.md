@@ -52,6 +52,13 @@ More info at:
 
 ```json
 {
+  "admin_tag": "\u0006[Admin]\u0001",
+  "hide_activity": false,
+  "admin_say_text": "\u0003{0}\u0001: {1}",
+  "admin_say_text_admins": "(Admins only) \u0003{0}\u0001: {1}",
+  "admin_list_min_flag": "@css/kick",
+  "admin_list_req_flag": "",
+  "freeze_duration": 5,
   "database": {
     "host": "192.168.0.118",
     "username": "root",
@@ -71,6 +78,14 @@ More info at:
   "ConfigVersion": 1
 }
 ```
+### General
+|Field|Default|About|
+|---|---|---|
+|`admin_tag`|[Admin]|Admin actions/chat prefix, supports [Chat colors](https://github.com/roflmuffin/CounterStrikeSharp/blob/main/managed/CounterStrikeSharp.API/Modules/Utils/ChatColors.cs).|
+|`hide_activity`|`false`|Hide/Show admin actions.|
+|`admin_list_min_flag`|`@css/kick`|Min. required flag to show in the `admins` command.|
+|`admin_list_req_flag`|none|Min. required flag to use the `admins` command.|
+|`freeze_duration`|5|Default `freeze` command duration.|
 
 #### Database config
 |Field|Default|About|
